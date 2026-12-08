@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "transformed": {
+            "trigger": "cobblemon:aspects_collected",
+            "conditions": {
+                "species": "cobblemon:jigglypuff",
+                "aspects": [
+                    "partner",
+                    "primal"
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "function": "partnerpack:mark_primal"
+    }
+}

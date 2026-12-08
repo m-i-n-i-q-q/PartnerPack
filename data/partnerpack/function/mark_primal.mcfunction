@@ -1,0 +1,1 @@
+scoreboard players set @s partnerpack.primal_ready -1

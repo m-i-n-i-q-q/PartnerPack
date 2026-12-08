@@ -1,0 +1,20 @@
+onStart(pokemon) {
+    const species = pokemon.species;
+    const pokeId = species.id;
+    const pokeName = species.name;
+
+    let formesList = [];
+    if (species.otherFormes && species.otherFormes.length > 0) {
+      formesList = species.otherFormes;
+    } else if (species.baseSpecies && species.baseSpecies !== species.name) {
+      const baseData = this.dex.species.get(species.baseSpecies);
+      if (baseData && baseData.otherFormes) {
+        formesList = [baseData.id, ...baseData.otherFormes];
+      }
+    }
+
+    const formesText = formesList.length > 0 ? formesList.join(', ') : 'None';
+
+    console.log(`[Cobblemon Debug] ID: ${pokeId} | Name: ${pokeName}`);
+    console.log(`[Cobblemon Debug] Formes: ${formesText}`);
+  },

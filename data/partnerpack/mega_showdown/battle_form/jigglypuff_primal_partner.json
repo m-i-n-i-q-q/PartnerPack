@@ -1,0 +1,26 @@
+{
+    "pokemons": [
+        "Jigglypuff"
+    ],
+    "showdown_form_change_id": "primal",
+    "aspect_conditions": {
+        "apply": {
+            "aspect": {
+                "required_aspects": [
+                    [
+                        "partner-normal"
+                    ]
+                ]
+            },
+            "aspects": [
+                "partner=primal"
+            ]
+        },
+        "revert": {
+            "aspects": [
+                "partner=normal"
+            ]
+        }
+    },
+    "effect": "mega_showdown:meloetta_music"
+}

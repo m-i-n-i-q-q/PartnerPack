@@ -1,0 +1,14 @@
+{
+    "keys": [
+        "partner"
+    ],
+    "type": "choice",
+    "choices": [
+    "normal",
+    "primal",
+    "none"
+  ],
+    "isAspect": true,
+    "default": "none",
+    "aspectFormat": "partner-{{choice}}"
+}

@@ -1,0 +1,41 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:lightning_rod"
+        },
+        "title": "遠古旋律的共鳴",
+        "description": "讓夥伴胖丁透過Z力量進行原始回歸並贏得對戰，領悟了《爆音波》與《滅亡之歌》！",
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+    },
+    "criteria": {
+        "won_after_primal": {
+            "trigger": "cobblemon:battles_won",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "minecraft:entity_scores",
+                        "entity": "this",
+                        "scores": {
+                            "partnerpack.primal_ready": -1
+                        }
+                    }
+                ],
+                "count": 1,
+                "party": [
+                    {
+                        "species": "cobblemon:jigglypuff",
+                        "aspects": [
+                            "partner"
+                        ]
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "function": "partnerpack:grant_primal_moves"
+    }
+}
